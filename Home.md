@@ -1,5 +1,4 @@
-# PhoneGap Enterprise 
-## Introduction for Developers
+# PhoneGap Enterprise for Developers
 
 ## Outline
 
